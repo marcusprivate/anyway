@@ -1294,8 +1294,8 @@
   images:
     - src: "content/images/20010624_het_begin_maartenhuis_texel.webp"
       alt: "Het begin - Maartenhuis - Texel"
-      width: 400
-      height: 300
+      width: 1440
+      height: 1080
     - src: "content/images/20010624_het_begin_maartenhuis_texel_02.webp"
       alt: "Het begin - Maartenhuis - Texel"
       width: 1600
